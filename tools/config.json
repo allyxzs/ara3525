@@ -1,0 +1,33 @@
+{
+ "n": 3525,
+ "name": "Composition & Framing Shoot Planner",
+ "function": "plans a composition frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#34d399",
+ "layout": "ledger",
+ "port": 35250,
+ "defaults": [
+  60.0,
+  6.0,
+  15.0,
+  20.0
+ ],
+ "result": [
+  108.0,
+  10.0,
+  18.0,
+  33.33
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 40 V14 H40 M80 14 H106 V40 M106 80 V106 H80 M40 106 H14 V80\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"60\" r=\"12\" fill=\"#34d399\"/></svg>"
+}
