@@ -1,0 +1,10 @@
+name: ara3525
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Composition & Framing Shoot Planner — plans a composition frames session: total time with buffer, frames per setup and shooting pace (ARA 3525, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3525:
+    main: src/main.cr
